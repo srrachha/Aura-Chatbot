@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Women's Healthcare Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-icon">
+                <i class="fas fa-hand-holding-heart" style="color: white;"></i>
+            </div>
+            <div class="header-info">
+                <h1>Aura</h1>
+                <p>Your AI Healthcare Companion</p>
+            </div>
+        </header>
+
+        <main class="chat-messages" id="chat-messages">
+            <!-- Initial Bot Message -->
+            <div class="message bot-message">
+                Hello! I'm Aura, your personalized healthcare companion. I can help you with diet plans, daily routines, and wellness tips tailored for women. How can I assist you today?
+            </div>
+        </main>
+
+        <section class="chat-input-area">
+            <div class="suggestions">
+                <div class="chip" onclick="sendSuggested('PCOS diet tips')">PCOS Diet</div>
+                <div class="chip" onclick="sendSuggested('Pregnancy wellness')">Pregnancy</div>
+                <div class="chip" onclick="sendSuggested('Improved sleep routine')">Sleep Routine</div>
+                <div class="chip" onclick="sendSuggested('Anemia prevention')">Iron Intake</div>
+            </div>
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

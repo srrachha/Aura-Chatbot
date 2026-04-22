@@ -1,0 +1,69 @@
+[
+  {
+    "name": "HealthCondition",
+    "entries": [
+      { "value": "PCOS", "synonyms": ["PCOS", "Polycystic Ovary Syndrome", "hormonal imbalance"] },
+      { "value": "Pregnancy", "synonyms": ["Pregnancy", "maternity", "expecting", "prenatal"] },
+      { "value": "Menopause", "synonyms": ["Menopause", "perimenopause", "hot flashes"] },
+      { "value": "Anemia", "synonyms": ["Anemia", "iron deficiency", "low iron"] }
+    ]
+  },
+  {
+    "name": "NutritionFocus",
+    "entries": [
+      { "value": "Iron-rich", "synonyms": ["iron-rich", "high iron", "blood health"] },
+      { "value": "Anti-inflammatory", "synonyms": ["anti-inflammatory", "healing diet"] },
+      { "value": "Low GI", "synonyms": ["low glycemic index", "low sugar", "insulin friendly"] },
+      { "value": "Protein-rich", "synonyms": ["protein-rich", "high protein"] }
+    ]
+  },
+  {
+    "name": "RoutineActivity",
+    "entries": [
+      { "value": "Morning Routine", "synonyms": ["morning routine", "start of day", "morning habits"] },
+      { "value": "Sleep Hygiene", "synonyms": ["sleep hygiene", "bedtime routine", "sleep quality"] },
+      { "value": "Exercise", "synonyms": ["exercise", "physical activity", "workout", "yoga"] }
+    ]
+  },
+  {
+    "name": "SymptomType",
+    "entries": [
+      { "value": "Cramps", "synonyms": ["cramps", "period pain", "abdominal pain"] },
+      { "value": "Fatigue", "synonyms": ["fatigue", "tiredness", "low energy"] },
+      { "value": "Mood Swings", "synonyms": ["mood swings", "irritability", "emotional"] }
+    ]
+  },
+  {
+    "name": "MealCategory",
+    "entries": [
+      { "value": "Breakfast", "synonyms": ["breakfast", "morning meal"] },
+      { "value": "Lunch", "synonyms": ["lunch", "midday meal"] },
+      { "value": "Dinner", "synonyms": ["dinner", "evening meal"] },
+      { "value": "Snacks", "synonyms": ["snacks", "healthy bites"] }
+    ]
+  },
+  {
+    "name": "ExerciseMode",
+    "entries": [
+      { "value": "Yoga", "synonyms": ["yoga", "stretching", "asanas"] },
+      { "value": "Cardio", "synonyms": ["cardio", "walking", "running", "aerobics"] },
+      { "value": "Strength Training", "synonyms": ["strength training", "lifting", "weights"] }
+    ]
+  },
+  {
+    "name": "VitalityBooster",
+    "entries": [
+      { "value": "Hydration", "synonyms": ["hydration", "drinking water", "fluid intake"] },
+      { "value": "Supplements", "synonyms": ["supplements", "vitamins", "minerals"] },
+      { "value": "Energy drink", "synonyms": ["energy drink", "detox water", "electrolytes"] }
+    ]
+  },
+  {
+    "name": "SelfCareAction",
+    "entries": [
+      { "value": "Meditation", "synonyms": ["meditation", "mindfulness", "deep breathing"] },
+      { "value": "Skincare", "synonyms": ["skincare", "skin routine", "facial care"] },
+      { "value": "Reading", "synonyms": ["reading", "relaxing with a book"] }
+    ]
+  }
+]
